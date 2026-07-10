@@ -900,7 +900,7 @@ export default function TopPage() {
                 { label: "サービスについて", href: "/about" },
                 { label: "利用規約", href: "/terms" },
                 { label: "プライバシーポリシー", href: "/privacy" },
-                { label: "お問い合わせ", href: "mailto:info@sl-i.co.jp" },
+                { label: "お問い合わせ", href: "mailto:info@kodomo-navi.com" },
               ].map(item => (
                 <Link key={item.label} href={item.href} style={{ display: "block", fontSize: 12, color: "#6a7d9a", marginBottom: 7, textDecoration: "none" }}>{item.label}</Link>
               ))}

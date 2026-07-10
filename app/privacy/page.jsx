@@ -61,7 +61,7 @@ export default function PrivacyPage() {
             },
             {
               title: "第7条（個人情報の開示・訂正・削除）",
-              body: "ユーザーは、当サービスが保有する自己の個人情報について、開示・訂正・削除を請求することができます。ご希望の場合は info@sl-i.co.jp までご連絡ください。",
+              body: "ユーザーは、当サービスが保有する自己の個人情報について、開示・訂正・削除を請求することができます。ご希望の場合は info@kodomo-navi.com までご連絡ください。",
             },
             {
               title: "第8条（プライバシーポリシーの変更）",
@@ -69,7 +69,7 @@ export default function PrivacyPage() {
             },
             {
               title: "第9条（お問い合わせ）",
-              body: "本ポリシーに関するお問い合わせは、info@sl-i.co.jp までご連絡ください。",
+              body: "本ポリシーに関するお問い合わせは、info@kodomo-navi.com までご連絡ください。",
             },
           ].map((section, i) => (
             <div key={i} style={{ marginBottom: 28 }}>

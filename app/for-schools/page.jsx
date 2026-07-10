@@ -77,11 +77,11 @@ export default function ForSchoolsPage() {
             掲載のお申し込み・掲載情報の修正・優先掲載プランのご相談は、メールで受け付けています。
             教室名・所在地・公式サイトURL・ご担当者名を添えてご連絡ください。
           </p>
-          <a href="mailto:info@sl-i.co.jp?subject=%E3%82%B3%E3%83%89%E3%83%A2%E3%81%AA%E3%82%89%E3%81%84%E3%81%94%E3%81%A8%20%E6%8E%B2%E8%BC%89%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B"
+          <a href="mailto:info@kodomo-navi.com?subject=%E3%82%B3%E3%83%89%E3%83%A2%E3%81%AA%E3%82%89%E3%81%84%E3%81%94%E3%81%A8%20%E6%8E%B2%E8%BC%89%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B"
             style={{ display: "block", textAlign: "center", background: "#1B2A4A", color: "#fff", padding: "14px", borderRadius: 10, fontWeight: 800, fontSize: 15, textDecoration: "none" }}>
             メールで問い合わせる
           </a>
-          <p style={{ fontSize: 12, color: "#999", marginTop: 10, textAlign: "center" }}>info@sl-i.co.jp（平日3営業日以内に返信します）</p>
+          <p style={{ fontSize: 12, color: "#999", marginTop: 10, textAlign: "center" }}>info@kodomo-navi.com（平日3営業日以内に返信します）</p>
         </div>
 
         <div style={{ textAlign: "center" }}>

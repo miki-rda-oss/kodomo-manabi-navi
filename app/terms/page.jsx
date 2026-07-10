@@ -61,7 +61,7 @@ export default function TermsPage() {
             },
             {
               title: "第8条（お問い合わせ）",
-              body: "本規約に関するお問い合わせは、info@sl-i.co.jp までご連絡ください。",
+              body: "本規約に関するお問い合わせは、info@kodomo-navi.com までご連絡ください。",
             },
           ].map((section, i) => (
             <div key={i} style={{ marginBottom: 28 }}>

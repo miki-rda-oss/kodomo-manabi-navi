@@ -46,7 +46,7 @@ const datasetSchema = {
   creator: {
     "@type": "Organization",
     name: "株式会社スポーツ＆ライフ・イノベーション",
-    url: "https://sl-i.co.jp/",
+    url: "https://www.kodomo-navi.com/",
   },
   datePublished: "2026-05-27",
   temporalCoverage: "2026-05-23/2026-05-27",

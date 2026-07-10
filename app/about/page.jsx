@@ -21,7 +21,7 @@ const orgSchema = {
   "@id": `${BASE_URL}/#organization`,
   "name": "コドモならいごと",
   "url": BASE_URL,
-  "email": "info@sl-i.co.jp",
+  "email": "info@kodomo-navi.com",
   "description": "子どもの習い事を検索・比較できる情報サービス。全国5,000教室以上を掲載。",
   "foundingDate": "2024",
   "areaServed": "JP",
@@ -148,7 +148,7 @@ export default function AboutPage() {
                 ["対象エリア", "全国47都道府県（順次拡大中）"],
                 ["利用料金", "完全無料"],
                 ["開始年", "2024年"],
-                ["お問い合わせ", "info@sl-i.co.jp"],
+                ["お問い合わせ", "info@kodomo-navi.com"],
               ].map(([label, value], i) => (
                 <tr key={i} style={{ borderBottom: "1px solid #f0f4f8" }}>
                   <td style={{ padding: "10px 12px", fontWeight: 700, color: "#555", whiteSpace: "nowrap", width: "35%", verticalAlign: "top" }}>{label}</td>

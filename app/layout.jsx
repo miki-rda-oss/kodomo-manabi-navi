@@ -52,7 +52,7 @@ const orgSchema = {
   "url": BASE_URL,
   "logo": `${BASE_URL}/logo.png`,
   "description": "子どもの習い事検索・比較サービス。全国5,000教室以上の口コミ・料金・体験情報を掲載。",
-  "contactPoint": { "@type": "ContactPoint", "contactType": "customer support", "email": "info@sl-i.co.jp" },
+  "contactPoint": { "@type": "ContactPoint", "contactType": "customer support", "email": "info@kodomo-navi.com" },
   "sameAs": [],
 };
 
