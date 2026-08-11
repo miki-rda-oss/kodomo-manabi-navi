@@ -56,15 +56,6 @@ const editorsSchema = [
     "description": "フィットネスインストラクター。2008年(株)OGスポーツフィットネスアカデミー エアロビクス養成科修了。「Fitness & FunLife」をテーマにイベント企画・グループ指導・パーソナル指導を展開。ジャパンルーキーコンテスト6位入賞、リトモス公式トレーナー。",
     "knowsAbout": ["フィットネス指導", "グループレッスン企画", "指導者育成"],
   },
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "@id": `${BASE_URL}/#supervisor-ueno`,
-    "name": "上野 凌大",
-    "jobTitle": "ダンス・エンタメ指導監修",
-    "description": "ダンサー・振付師・俳優。三代目 J Soul Brothers・EXILE・BTS WORLD TOUR・JO1など大型公演のサポートダンサーとして多数出演。2025年よりバンタン専門学校ダンス特別講師を務め、プロの舞台現場経験を活かした指導・監修を担当。",
-    "knowsAbout": ["ダンス指導", "振付・演出", "舞台/エンタメ出演"],
-  },
 ];
 
 const aboutSchema = {
@@ -79,7 +70,6 @@ const aboutSchema = {
     { "@id": `${BASE_URL}/#supervisor-uohara` },
     { "@id": `${BASE_URL}/#supervisor-komazawa` },
     { "@id": `${BASE_URL}/#supervisor-iwahashi` },
-    { "@id": `${BASE_URL}/#supervisor-ueno` },
   ],
   "breadcrumb": {
     "@type": "BreadcrumbList",
@@ -295,25 +285,6 @@ export default function AboutPage() {
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 10 }}>
                   {["リトモス公式トレーナー", "コンテスト入賞", "イベント企画・指導"].map((t, i) => (
                     <span key={i} style={{ fontSize: 11, background: "#e0f2f1", color: "#00897B", borderRadius: 20, padding: "2px 10px", fontWeight: 600 }}>{t}</span>
-                  ))}
-                </div>
-              </div>
-            </div>
-            {/* Supervisor 4 */}
-            <div style={{ display: "flex", gap: 14, alignItems: "flex-start", padding: "16px", background: "#f8f9fb", borderRadius: 12, border: "1px solid #eef1f6" }}>
-              <div style={{ width: 56, height: 56, borderRadius: "50%", background: "linear-gradient(135deg, #1976D2, #42A5F5)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 26, flexShrink: 0 }}>🕺</div>
-              <div style={{ flex: 1 }}>
-                <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", marginBottom: 4 }}>
-                  <span style={{ fontSize: 15, fontWeight: 800, color: "#1B2A4A" }}>上野 凌大</span>
-                  <span style={{ fontSize: 11, background: "#1976D215", color: "#1976D2", borderRadius: 6, padding: "2px 8px", fontWeight: 700 }}>ダンス・エンタメ指導監修</span>
-                </div>
-                <div style={{ fontSize: 12, color: "#888", marginBottom: 8 }}>ダンサー・振付師・俳優</div>
-                <div style={{ fontSize: 13, color: "#555", lineHeight: 1.8 }}>
-                  三代目 J Soul Brothers・EXILE・BTS WORLD TOUR・JO1など大型公演のサポートダンサーとして多数出演。2025年よりバンタン専門学校ダンス特別講師を務め、プロの舞台現場経験を活かした指導・監修を担当。
-                </div>
-                <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 10 }}>
-                  {["バンタン専門学校ダンス特別講師", "三代目JSB/BTS/JO1 出演歴", "振付・演出"].map((t, i) => (
-                    <span key={i} style={{ fontSize: 11, background: "#e3f2fd", color: "#1976D2", borderRadius: 20, padding: "2px 10px", fontWeight: 600 }}>{t}</span>
                   ))}
                 </div>
               </div>
