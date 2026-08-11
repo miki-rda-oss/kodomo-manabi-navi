@@ -32,22 +32,29 @@ const editorsSchema = [
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "@id": `${BASE_URL}/#editor-tanaka`,
-    "name": "田中 美咲",
-    "jobTitle": "編集長",
-    "worksFor": { "@id": `${BASE_URL}/#organization` },
-    "description": "子育て中の編集者。保護者として複数の習い事を経験した視点で、教室選びの情報整理・編集を担当。",
-    "knowsAbout": ["子供の習い事", "ダンス教室選び", "習い事比較"],
+    "@id": `${BASE_URL}/#supervisor-uohara`,
+    "name": "魚原 大介",
+    "jobTitle": "フィットネス・ダンス教育監修",
+    "description": "D-Revolutions代表・フィットネスインストラクター。2026年4月よりB-fitのレッスンアドバイザーに就任。全国のフィットネスクラブでのプログラム開発・指導者育成に携わる立場から、教室選びの監修を担当。",
+    "knowsAbout": ["フィットネス指導", "グループエクササイズ", "インストラクター育成"],
   },
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "@id": `${BASE_URL}/#editor-suzuki`,
-    "name": "鈴木 健太",
-    "jobTitle": "ダンス情報監修",
-    "worksFor": { "@id": `${BASE_URL}/#organization` },
-    "description": "ダンス経験のある編集スタッフ。子ども向けダンス教室の選び方・年齢別ガイド・ジャンル解説の編集を担当。",
-    "knowsAbout": ["ダンス", "HIPHOPダンス", "K-POPダンス", "子供ダンス教育"],
+    "@id": `${BASE_URL}/#supervisor-komazawa`,
+    "name": "駒澤 悟",
+    "jobTitle": "キッズダンス・フィットネス監修",
+    "description": "フィットネスコーディネーター・キッズダンススタジオ運営者。関西のフィットネスクラブでグループエクササイズインストラクター・パーソナルトレーナーとして活動し、指導者向けDVD監修・プログラム開発を多数手がける。国内外のコンテスト入賞歴・海外3カ国でのプレゼンテーション実績を持つ。",
+    "knowsAbout": ["キッズダンス指導", "フィットネスプログラム開発", "グループエクササイズ"],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": `${BASE_URL}/#supervisor-iwahashi`,
+    "name": "岩橋 悠太",
+    "jobTitle": "フィットネス指導監修",
+    "description": "フィットネスインストラクター。2008年(株)OGスポーツフィットネスアカデミー エアロビクス養成科修了。「Fitness & FunLife」をテーマにイベント企画・グループ指導・パーソナル指導を展開。ジャパンルーキーコンテスト6位入賞、リトモス公式トレーナー。",
+    "knowsAbout": ["フィットネス指導", "グループレッスン企画", "指導者育成"],
   },
 ];
 
@@ -60,8 +67,9 @@ const aboutSchema = {
   "dateModified": "2026-05-14",
   "publisher": { "@id": `${BASE_URL}/#organization` },
   "author": [
-    { "@id": `${BASE_URL}/#editor-tanaka` },
-    { "@id": `${BASE_URL}/#editor-suzuki` },
+    { "@id": `${BASE_URL}/#supervisor-uohara` },
+    { "@id": `${BASE_URL}/#supervisor-komazawa` },
+    { "@id": `${BASE_URL}/#supervisor-iwahashi` },
   ],
   "breadcrumb": {
     "@type": "BreadcrumbList",
@@ -224,40 +232,59 @@ export default function AboutPage() {
         <div style={{ background: "#fff", borderRadius: 18, padding: "28px 24px", marginBottom: 20, border: "1.5px solid #e8edf4", boxShadow: "0 2px 12px rgba(0,0,0,.05)" }}>
           <h2 style={{ fontSize: 18, fontWeight: 900, color: "#1B2A4A", marginBottom: 16, paddingBottom: 12, borderBottom: "2px solid #FF8A0020" }}>👥 編集チームについて</h2>
           <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-            {/* Editor 1 */}
+            {/* Supervisor 1 */}
             <div style={{ display: "flex", gap: 14, alignItems: "flex-start", padding: "16px", background: "#f8f9fb", borderRadius: 12, border: "1px solid #eef1f6" }}>
-              <div style={{ width: 56, height: 56, borderRadius: "50%", background: "linear-gradient(135deg, #FF8A00, #FFB347)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 26, flexShrink: 0 }}>✍️</div>
+              <div style={{ width: 56, height: 56, borderRadius: "50%", background: "linear-gradient(135deg, #FF8A00, #FFB347)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 26, flexShrink: 0 }}>🏋️</div>
               <div style={{ flex: 1 }}>
                 <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", marginBottom: 4 }}>
-                  <span style={{ fontSize: 15, fontWeight: 800, color: "#1B2A4A" }}>田中 美咲</span>
-                  <span style={{ fontSize: 11, background: "#FF8A0015", color: "#E65100", borderRadius: 6, padding: "2px 8px", fontWeight: 700 }}>編集長</span>
+                  <span style={{ fontSize: 15, fontWeight: 800, color: "#1B2A4A" }}>魚原 大介</span>
+                  <span style={{ fontSize: 11, background: "#FF8A0015", color: "#E65100", borderRadius: 6, padding: "2px 8px", fontWeight: 700 }}>フィットネス・ダンス教育監修</span>
                 </div>
-                <div style={{ fontSize: 12, color: "#888", marginBottom: 8 }}>子育て中の編集者</div>
+                <div style={{ fontSize: 12, color: "#888", marginBottom: 8 }}>D-Revolutions代表・フィットネスインストラクター</div>
                 <div style={{ fontSize: 13, color: "#555", lineHeight: 1.8 }}>
-                  保護者として複数の習い事を経験した視点で、教室選びの情報整理・編集を担当。各教室の公式サイト・公開情報を調査し、保護者が本当に知りたい情報を届けることをモットーにしています。
+                  2026年4月よりB-fitのレッスンアドバイザーに就任。全国のフィットネスクラブでのプログラム開発・指導者育成に携わる立場から、教室選びの監修を担当。
                 </div>
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 10 }}>
-                  {["保護者目線", "公開情報を調査・編集", "11カテゴリ担当"].map((t, i) => (
+                  {["D-Revolutions代表", "B-fitレッスンアドバイザー", "指導者育成"].map((t, i) => (
                     <span key={i} style={{ fontSize: 11, background: "#f0f4ff", color: "#3949AB", borderRadius: 20, padding: "2px 10px", fontWeight: 600 }}>{t}</span>
                   ))}
                 </div>
               </div>
             </div>
-            {/* Editor 2 */}
+            {/* Supervisor 2 */}
             <div style={{ display: "flex", gap: 14, alignItems: "flex-start", padding: "16px", background: "#f8f9fb", borderRadius: 12, border: "1px solid #eef1f6" }}>
-              <div style={{ width: 56, height: 56, borderRadius: "50%", background: "linear-gradient(135deg, #7B1FA2, #AB47BC)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 26, flexShrink: 0 }}>🕺</div>
+              <div style={{ width: 56, height: 56, borderRadius: "50%", background: "linear-gradient(135deg, #7B1FA2, #AB47BC)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 26, flexShrink: 0 }}>💃</div>
               <div style={{ flex: 1 }}>
                 <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", marginBottom: 4 }}>
-                  <span style={{ fontSize: 15, fontWeight: 800, color: "#1B2A4A" }}>鈴木 健太</span>
-                  <span style={{ fontSize: 11, background: "#7B1FA215", color: "#7B1FA2", borderRadius: 6, padding: "2px 8px", fontWeight: 700 }}>ダンス監修</span>
+                  <span style={{ fontSize: 15, fontWeight: 800, color: "#1B2A4A" }}>駒澤 悟</span>
+                  <span style={{ fontSize: 11, background: "#7B1FA215", color: "#7B1FA2", borderRadius: 6, padding: "2px 8px", fontWeight: 700 }}>キッズダンス・フィットネス監修</span>
                 </div>
-                <div style={{ fontSize: 12, color: "#888", marginBottom: 8 }}>ダンス経験のある編集スタッフ</div>
+                <div style={{ fontSize: 12, color: "#888", marginBottom: 8 }}>フィットネスコーディネーター・キッズダンススタジオ運営者</div>
                 <div style={{ fontSize: 13, color: "#555", lineHeight: 1.8 }}>
-                  HIP HOP・K-POPダンスの経験をもとに、ダンス教室の選び方・年齢別の取り組み方・ジャンル解説の編集を担当。「3〜4歳から始めるリトミックダンスの重要性」「小学生のHIPHOP入門」などのコンテンツを編集。
+                  関西のフィットネスクラブでグループエクササイズインストラクター・パーソナルトレーナーとして活動し、指導者向けDVD監修・プログラム開発を多数手がける。国内外のコンテスト入賞歴・海外3カ国でのプレゼンテーション実績を持つ。
                 </div>
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 10 }}>
-                  {["ダンス経験者", "HIPHOP/K-POP", "ガイド編集"].map((t, i) => (
+                  {["キッズダンススタジオ運営", "プログラム監修", "国内外コンテスト入賞"].map((t, i) => (
                     <span key={i} style={{ fontSize: 11, background: "#f5f0ff", color: "#7B1FA2", borderRadius: 20, padding: "2px 10px", fontWeight: 600 }}>{t}</span>
+                  ))}
+                </div>
+              </div>
+            </div>
+            {/* Supervisor 3 */}
+            <div style={{ display: "flex", gap: 14, alignItems: "flex-start", padding: "16px", background: "#f8f9fb", borderRadius: 12, border: "1px solid #eef1f6" }}>
+              <div style={{ width: 56, height: 56, borderRadius: "50%", background: "linear-gradient(135deg, #00897B, #26A69A)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 26, flexShrink: 0 }}>🤸</div>
+              <div style={{ flex: 1 }}>
+                <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", marginBottom: 4 }}>
+                  <span style={{ fontSize: 15, fontWeight: 800, color: "#1B2A4A" }}>岩橋 悠太</span>
+                  <span style={{ fontSize: 11, background: "#00897B15", color: "#00897B", borderRadius: 6, padding: "2px 8px", fontWeight: 700 }}>フィットネス指導監修</span>
+                </div>
+                <div style={{ fontSize: 12, color: "#888", marginBottom: 8 }}>フィットネスインストラクター</div>
+                <div style={{ fontSize: 13, color: "#555", lineHeight: 1.8 }}>
+                  2008年(株)OGスポーツフィットネスアカデミー エアロビクス養成科修了。「Fitness & FunLife」をテーマにイベント企画・グループ指導・パーソナル指導を展開。ジャパンルーキーコンテスト6位入賞、リトモス公式トレーナー。
+                </div>
+                <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 10 }}>
+                  {["リトモス公式トレーナー", "コンテスト入賞", "イベント企画・指導"].map((t, i) => (
+                    <span key={i} style={{ fontSize: 11, background: "#e0f2f1", color: "#00897B", borderRadius: 20, padding: "2px 10px", fontWeight: 600 }}>{t}</span>
                   ))}
                 </div>
               </div>
