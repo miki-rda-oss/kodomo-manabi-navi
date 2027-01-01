@@ -9,7 +9,7 @@ const S = {
       tags:["初心者クラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["ヒップホップ","ジャズ","ロック","K-POP","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"野々市校",ad:"野々市市本町2丁目",st:"野々市駅より徒歩5分",url:"https://re-dia.jp/nonoichi/"}],
+      locs:[{n:"野々市校",ad:"野々市市扇が丘29-11 ナレイプアラニフラ・スタジオ内",st:"北陸鉄道石川線「馬替駅」徒歩14分",url:"https://re-dia.jp/nonoichi/"}],
       revs:[{g:"女の子",a:"5歳〜",l:"野々市校",t:"先生たちはみんな優しくて毎週楽しみに通っています。ダンスだけでなく人としても成長しました。"},{g:"女の子",a:"8歳〜",l:"野々市校",t:"DANCEを始めてから人前で堂々と自分の思いを伝えられるようになりました。"}],
       color:"#E53935",emoji:"🏆"},
   ],
@@ -40,7 +40,7 @@ const S = {
       tags:["K-POPクラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["K-POP","ヒップホップ","ジャズ","ロック","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"野々市校",ad:"野々市市本町2丁目",st:"野々市駅より徒歩5分",url:"https://re-dia.jp/nonoichi/"}],
+      locs:[{n:"野々市校",ad:"野々市市扇が丘29-11 ナレイプアラニフラ・スタジオ内",st:"北陸鉄道石川線「馬替駅」徒歩14分",url:"https://re-dia.jp/nonoichi/"}],
       revs:[{g:"女の子",a:"8歳〜",l:"野々市校",t:"K-POPの曲で踊れるのがとても楽しい！毎週通うのが楽しみです。"},{g:"女の子",a:"10歳〜",l:"野々市校",t:"推しの振付を本格的に学べて最高！基礎もしっかり身につきました。"}],
       color:"#E53935",emoji:"🏆"},
   ],
@@ -98,7 +98,7 @@ export default function App(){
         <a href="/blog/kids-dance-age-guide" style={{fontSize:14,fontWeight:700,color:"#1565C0",textDecoration:"none"}}>→ 子供のダンス習い事 何歳から始める？完全ガイド</a>
       </div>
       <h3 style={{fontSize:17,fontWeight:900,color:"#1a1a2e",marginBottom:14}}>❓ 野々市市のダンス教室 よくある質問</h3>
-      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 野々市市でおすすめのダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが野々市・御経塚エリアに展開。金沢市との境界付近の教室も候補に入れて探すと選択肢が広がります。初回体験無料。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 野々市市のダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝5,000〜9,000円程度が相場です。コンパクトな市域ですが金沢市の教室も通いやすい立地なので、広めのエリアで検討しましょう。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 野々市市で3歳からダンスを習わせたい</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーの「リトルクラス」が3〜6歳対象です。楽しいダンスの基礎を音楽に合わせて学べます。まずは体験レッスンで確認してみましょう。</div></div>
+      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 野々市市でおすすめのダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが野々市市扇が丘に展開。金沢市との境界付近の教室も候補に入れて探すと選択肢が広がります。初回体験無料。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 野々市市のダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝5,000〜9,000円程度が相場です。コンパクトな市域ですが金沢市の教室も通いやすい立地なので、広めのエリアで検討しましょう。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 野々市市で3歳からダンスを習わせたい</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーの「リトルクラス」が3〜6歳対象です。楽しいダンスの基礎を音楽に合わせて学べます。まずは体験レッスンで確認してみましょう。</div></div>
     </div></section>
 <section style={{background:"#fff",padding:"36px 20px",borderTop:"1px solid #eee"}}><div style={{maxWidth:1100,margin:"0 auto"}}>
       <h2 style={{fontSize:20,fontWeight:900,color:"#1a1a2e",marginBottom:18}}>💡 野々市市でダンス教室を選ぶポイント</h2>

@@ -4,13 +4,13 @@ const CAT_SLUG={"ダンス":"dance","K-POP":"kpop","スイミング":"swimming",
 
 const S = {
   "ダンス": [
-    { id:"d0",name:"リディアダンスアカデミー",rating:4.8,rc:45,age:"3歳〜15歳",featured:true,url:"https://re-dia.jp/nakayama/",
-      desc:"初心者クラスが充実した3歳から学べるキッズダンススクール。現役プロダンサー講師200名以上在籍。全国100校以上展開。横浜市緑区に1校。",
+    { id:"d0",name:"リディアダンスアカデミー",rating:4.8,rc:45,age:"3歳〜15歳",featured:true,url:"https://re-dia.jp/aobadai/",
+      desc:"初心者クラスが充実した3歳から学べるキッズダンススクール。現役プロダンサー講師200名以上在籍。全国100校以上展開。横浜市緑区内に校舎はなく、近隣の青葉台校（横浜市青葉区）が通える校舎です。",
       tags:["初心者クラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["ヒップホップ","ジャズ","ロック","K-POP","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"中山校",ad:"横浜市緑区中山町",st:"中山駅より徒歩5分",url:"https://re-dia.jp/nakayama/"}],
-      revs:[{g:"女の子",a:"5歳〜",l:"中山校",t:"先生たちはみんな優しくて毎週楽しみに通っています。ダンスだけでなく人としても成長しました。"},{g:"女の子",a:"8歳〜",l:"中山校",t:"DANCEを始めてから人前で堂々と自分の思いを伝えられるようになりました。"}],
+      locs:[{n:"青葉台校",ad:"横浜市青葉区青葉台2丁目2-1 村田マンション 2-D 2階",st:"青葉台駅徒歩3分",url:"https://re-dia.jp/aobadai/"}],
+      revs:[],
       color:"#E53935",emoji:"🏆"},
   ],
   "サッカー": [
@@ -35,13 +35,13 @@ const S = {
     { id:"k1",name:"極真会館 横浜市緑区道場",rating:4.5,rc:35,age:"4歳〜",desc:"世界最大の空手団体。礼儀作法と強い心を育てる伝統的な空手教育。",courses:[{n:"少年部",p:7700,a:"4歳〜12歳"}],locs:[{n:"横浜市緑区道場",ad:"神奈川県横浜市緑区",st:"最寄駅より徒歩5分"}],revs:[{g:"男の子",a:"5歳〜",l:"横浜市緑区道場",t:"礼儀正しくなり粘り強さが身につきました。"}],color:"#F44336",emoji:"🥋"},
   ],
   "K-POP": [
-    { id:"kp0",name:"リディアダンスアカデミー",rating:4.8,rc:45,age:"3歳〜15歳",featured:true,url:"https://re-dia.jp/nakayama/",
-      desc:"K-POPダンスクラスも充実！最新の楽曲で楽しくダンス。プロ講師200名以上在籍、全国100校以上。横浜市緑区に1校。",
+    { id:"kp0",name:"リディアダンスアカデミー",rating:4.8,rc:45,age:"3歳〜15歳",featured:true,url:"https://re-dia.jp/aobadai/",
+      desc:"K-POPダンスクラスも充実！最新の楽曲で楽しくダンス。プロ講師200名以上在籍、全国100校以上。横浜市緑区内に校舎はなく、近隣の青葉台校（横浜市青葉区）が通える校舎です。",
       tags:["K-POPクラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["K-POP","ヒップホップ","ジャズ","ロック","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"中山校",ad:"横浜市緑区中山町",st:"中山駅より徒歩5分",url:"https://re-dia.jp/nakayama/"}],
-      revs:[{g:"女の子",a:"8歳〜",l:"中山校",t:"K-POPの曲で踊れるのがとても楽しい！毎週通うのが楽しみです。"},{g:"女の子",a:"10歳〜",l:"中山校",t:"推しの振付を本格的に学べて最高！基礎もしっかり身につきました。"}],
+      locs:[{n:"青葉台校",ad:"横浜市青葉区青葉台2丁目2-1 村田マンション 2-D 2階",st:"青葉台駅徒歩3分",url:"https://re-dia.jp/aobadai/"}],
+      revs:[],
       color:"#E53935",emoji:"🏆"},
   ],
   "リトミック": [
@@ -105,7 +105,7 @@ return (<article style={{background:"linear-gradient(135deg,#fff,#FFF8F7)",borde
   <div style={{padding:"8px 22px 0",display:"flex",flexWrap:"wrap",gap:4}}>{s.genres.map((g,i)=><span key={i} style={{background:`${s.color}10`,color:s.color,padding:"2px 7px",borderRadius:12,fontSize:10,fontWeight:600,border:`1px solid ${s.color}20`}}>{g}</span>)}</div>
   {s.revs.length>0&&(<div style={{margin:"14px 22px 0",background:"#FFF8F7",borderRadius:12,padding:14,borderLeft:`4px solid ${s.color}`}}><div style={{display:"flex",alignItems:"center",gap:6,marginBottom:6}}><div style={{width:28,height:28,borderRadius:"50%",background:`${s.color}44`,display:"flex",alignItems:"center",justifyContent:"center",fontSize:12}}>👤</div><span style={{fontSize:11,color:"#888"}}>{s.revs[ri].g}／{s.revs[ri].a}　{s.revs[ri].l}</span></div><p style={{margin:0,fontSize:13,color:"#444",lineHeight:1.7}}>「{s.revs[ri].t}」</p>{s.revs.length>1&&<div style={{display:"flex",gap:5,marginTop:8,justifyContent:"center"}}>{s.revs.map((_,i)=><button key={i} onClick={()=>setRi(i)} style={{width:7,height:7,borderRadius:"50%",border:"none",background:i===ri?s.color:"#ddd",cursor:"pointer"}}/>)}</div>}</div>)}
   <Acc title={`📋 コース・料金（${s.courses.length}件）`} color={s.color} open={exp} toggle={()=>setExp(!exp)}>{s.courses.map((c,i)=><CRow key={i} c={c} color={s.color} i={i}/>)}</Acc>
-  <Acc title={`📍 横浜市緑区の教室（${s.locs.length}校）`} color={s.color} open={loc} toggle={()=>setLoc(!loc)}>{s.locs.map((l,i)=><LocRow key={i} l={l} color={s.color} last={i===s.locs.length-1}/>)}</Acc>
+  <Acc title={`📍 近隣の教室（${s.locs.length}校）`} color={s.color} open={loc} toggle={()=>setLoc(!loc)}>{s.locs.map((l,i)=><LocRow key={i} l={l} color={s.color} last={i===s.locs.length-1}/>)}</Acc>
   <div style={{padding:"18px 22px"}}><a href={s.url} target="_blank" rel="noopener noreferrer" style={{display:"flex",alignItems:"center",justifyContent:"center",gap:8,padding:"14px",borderRadius:14,background:`linear-gradient(135deg,${s.color},${s.color}cc)`,color:"#fff",fontWeight:800,fontSize:14,textDecoration:"none",boxShadow:`0 6px 20px ${s.color}44`}}>📝 無料体験レッスンに申し込む</a></div>
 {s.featured&&<div style={{padding:"0 22px 18px"}}><a href={s.trialUrl||s.url||"https://lin.ee/v9q2QAX"} target="_blank" rel="noopener noreferrer" style={{display:"block",background:"linear-gradient(135deg,#E53935,#B71C1C)",color:"#fff",textAlign:"center",padding:"14px 20px",borderRadius:14,fontWeight:900,fontSize:15,textDecoration:"none",boxShadow:"0 4px 16px rgba(229,57,53,.4)",letterSpacing:".5px"}}>🎵 無料体験を申し込む →</a></div>}</article>);}
 
@@ -184,7 +184,7 @@ export default function App(){
       <FAQ q={`横浜市緑区で人気の${cat}スクールは？`} a={`横浜市緑区で人気の${cat}スクールは${schools.slice(0,3).map(s=>`${s.name}（${s.rating?s.rating+'点':'-'}）`).join('、')}などがあります。`}/>
       <FAQ q={`${cat}スクールの月謝はいくら？`} a={`横浜市緑区の${cat}スクールの月謝相場は${info.fee}です。`}/>
       <FAQ q={`子どもに${cat}を習わせるメリットは？`} a={`${info.skills}などが身につきます。${info.desc}`}/>
-      {cat==="ダンス"&&<FAQ q="リディアダンスアカデミーの横浜市緑区の教室は？" a="横浜市緑区には中山校の1校があります。初回体験無料です。"/>}
+      {cat==="ダンス"&&<FAQ q="リディアダンスアカデミーの横浜市緑区の教室は？" a="横浜市緑区内に校舎はなく、近隣の青葉台校（横浜市青葉区）が通える校舎です。初回体験無料です。"/>}
     </div></section>
 
 
@@ -196,7 +196,7 @@ export default function App(){
         <a href="/blog/kanto-kids-dance-school-ranking" style={{fontSize:14,fontWeight:700,color:"#1565C0",textDecoration:"none"}}>→ 関東のキッズダンス教室おすすめランキングを見る</a>
       </div>
       <h3 style={{fontSize:17,fontWeight:900,color:"#1a1a2e",marginBottom:14}}>❓ 緑区のダンス教室 よくある質問</h3>
-      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 緑区でおすすめのキッズダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが緑区エリアに展開しています。3歳から通えるクラスがあり、初回体験無料で気軽に試せます。長津田・十日市場エリアにも選択肢があります。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 緑区のダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝6,000〜12,000円が相場です。横浜市内の郊外エリアは比較的リーズナブルな教室も多く、コスパよく始められます。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 緑区で土日に通えるダンス教室はありますか？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. はい、多くのスクールが土日クラスを設けています。共働き家庭や週末の活動として人気です。体験予約時に希望するスケジュールが空いているか確認しましょう。</div></div>
+      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 緑区でおすすめのキッズダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーは緑区内に校舎がなく、近隣の青葉台校（青葉区）に通えます。3歳から通えるクラスがあり、初回体験無料で気軽に試せます。長津田・十日市場エリアにも選択肢があります。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 緑区のダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝6,000〜12,000円が相場です。横浜市内の郊外エリアは比較的リーズナブルな教室も多く、コスパよく始められます。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 緑区で土日に通えるダンス教室はありますか？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. はい、多くのスクールが土日クラスを設けています。共働き家庭や週末の活動として人気です。体験予約時に希望するスケジュールが空いているか確認しましょう。</div></div>
     </div></section>
 <section style={{background:"#fff",padding:"36px 20px",borderTop:"1px solid #eee"}}><div style={{maxWidth:1100,margin:"0 auto"}}>
       <h2 style={{fontSize:20,fontWeight:900,color:"#1a1a2e",marginBottom:18}}>💡 横浜市緑区でダンス教室を選ぶポイント</h2>

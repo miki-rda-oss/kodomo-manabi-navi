@@ -4,13 +4,13 @@ const CAT_SLUG={"ダンス":"dance","K-POP":"kpop","スイミング":"swimming",
 
 const S = {
   "ダンス": [
-    { id:"d0",name:"リディアダンスアカデミー",rating:4.8,rc:45,age:"3歳〜15歳",featured:true,url:"https://re-dia.jp/boushima/",
-      desc:"初心者クラスが充実した3歳から学べるキッズダンススクール。現役プロダンサー講師200名以上在籍。全国100校以上展開。茨木市に1校。",
+    { id:"d0",name:"リディアダンスアカデミー",rating:4.8,rc:45,age:"小学生〜",featured:true,url:"https://re-dia.jp/boushima/",
+      desc:"初心者クラスが充実した小学生から学べるキッズダンススクール。現役プロダンサー講師200名以上在籍。全国100校以上展開。茨木市に1校。",
       tags:["初心者クラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["ヒップホップ","ジャズ","ロック","K-POP","ブレイクダンス","ポップ","ワック"],
-      courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"坊島校",ad:"茨木市坊島1丁目",st:"茨木駅より徒歩10分",url:"https://re-dia.jp/boushima/"}],
-      revs:[{g:"女の子",a:"5歳〜",l:"坊島校",t:"先生たちはみんな優しくて毎週楽しみに通っています。ダンスだけでなく人としても成長しました。"},{g:"女の子",a:"8歳〜",l:"坊島校",t:"DANCEを始めてから人前で堂々と自分の思いを伝えられるようになりました。"}],
+      courses:[{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
+      locs:[{n:"彩都西校",ad:"茨木市彩都あさぎ1丁目3-6 シエリア彩都コミュニティセンター",st:"大阪モノレール彩都西駅徒歩3分",url:"https://re-dia.jp/saitonishi/"}],
+      revs:[],
       color:"#E53935",emoji:"🏆"},
   ],
   "サッカー": [
@@ -35,13 +35,13 @@ const S = {
     { id:"k1",name:"極真会館 茨木市道場",rating:4.5,rc:35,age:"4歳〜",desc:"礼儀作法と強い心を育てる伝統的な空手教育。",courses:[{n:"少年部",p:7700,a:"4歳〜12歳"}],locs:[{n:"茨木市道場",ad:"大阪府茨木市",st:"最寄駅より徒歩5分"}],revs:[{g:"男の子",a:"5歳〜",l:"茨木市道場",t:"粘り強さが身につきました。"}],color:"#F44336",emoji:"🥋"},
   ],
   "K-POP": [
-    { id:"kp0",name:"リディアダンスアカデミー",rating:4.8,rc:45,age:"3歳〜15歳",featured:true,url:"https://re-dia.jp/boushima/",
+    { id:"kp0",name:"リディアダンスアカデミー",rating:4.8,rc:45,age:"小学生〜",featured:true,url:"https://re-dia.jp/boushima/",
       desc:"K-POPダンスクラスも充実！プロ講師200名以上在籍、全国100校以上。茨木市に1校。",
       tags:["K-POPクラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["K-POP","ヒップホップ","ジャズ","ロック","ブレイクダンス","ポップ","ワック"],
-      courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"坊島校",ad:"茨木市坊島1丁目",st:"茨木駅より徒歩10分",url:"https://re-dia.jp/boushima/"}],
-      revs:[{g:"女の子",a:"8歳〜",l:"坊島校",t:"K-POPの曲で踊れるのがとても楽しい！毎週通うのが楽しみです。"},{g:"女の子",a:"10歳〜",l:"坊島校",t:"推しの振付を本格的に学べて最高！基礎もしっかり身につきました。"}],
+      courses:[{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
+      locs:[{n:"彩都西校",ad:"茨木市彩都あさぎ1丁目3-6 シエリア彩都コミュニティセンター",st:"大阪モノレール彩都西駅徒歩3分",url:"https://re-dia.jp/saitonishi/"}],
+      revs:[],
       color:"#E53935",emoji:"🏆"},
   ],
   "リトミック": [
@@ -88,7 +88,7 @@ export default function App(){
     <div style={{maxWidth:1100,margin:"0 auto",padding:"18px 20px 0"}}><div style={{fontSize:14,color:"#666"}}><span style={{fontWeight:800,fontSize:20,color:"#00838F"}}>{regular.length+(featured?1:0)}</span> 件のスクール</div></div>
     <main style={{maxWidth:1100,margin:"0 auto",padding:"14px 20px 40px",display:"flex",flexDirection:"column",gap:18}}>{featured&&<Featured s={featured} catName={cat}/>}{regular.map((s,i)=><Card key={s.id} s={s} idx={i} catName={cat}/>)}</main>
     <section style={{background:"#fff",borderTop:"1px solid #eee",padding:"36px 20px"}}><div style={{maxWidth:1100,margin:"0 auto"}}><h2 style={{fontSize:20,fontWeight:800,color:"#1a1a2e",marginBottom:14}}>{catData?.icon} {cat}スクールとは？</h2><p style={{fontSize:14,color:"#555",lineHeight:2}}>{info.desc}</p><div style={{marginTop:18,display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(180px,1fr))",gap:10}}><div style={{background:"#FFF3E0",borderRadius:14,padding:14,textAlign:"center"}}><div style={{fontSize:11,color:"#888"}}>💰 月謝相場</div><div style={{fontSize:16,fontWeight:800,color:"#E65100"}}>{info.fee}</div></div><div style={{background:"#E8F5E9",borderRadius:14,padding:14,textAlign:"center"}}><div style={{fontSize:11,color:"#888"}}>👶 対象年齢</div><div style={{fontSize:16,fontWeight:800,color:"#2E7D32"}}>{info.age}</div></div><div style={{background:"#E3F2FD",borderRadius:14,padding:14,textAlign:"center"}}><div style={{fontSize:11,color:"#888"}}>✨ スキル</div><div style={{fontSize:12,fontWeight:700,color:"#1565C0",lineHeight:1.6}}>{info.skills}</div></div></div></div></section>
-    <section style={{background:"#f5f6fa",padding:"36px 20px"}}><div style={{maxWidth:1100,margin:"0 auto"}}><h2 style={{fontSize:20,fontWeight:800,color:"#1a1a2e",marginBottom:18}}>❓ よくある質問</h2><FAQ q={`茨木市で人気の${cat}スクールは？`} a={`${schools.slice(0,3).map(s=>s.name).join('、')}などが人気です。`}/><FAQ q={`${cat}スクールの月謝は？`} a={`月謝相場は${info.fee}です。`}/>{cat==="ダンス"&&<FAQ q="リディアダンスアカデミーの茨木市の教室は？" a="坊島校の1校です。初回体験無料。"/>}</div></section>
+    <section style={{background:"#f5f6fa",padding:"36px 20px"}}><div style={{maxWidth:1100,margin:"0 auto"}}><h2 style={{fontSize:20,fontWeight:800,color:"#1a1a2e",marginBottom:18}}>❓ よくある質問</h2><FAQ q={`茨木市で人気の${cat}スクールは？`} a={`${schools.slice(0,3).map(s=>s.name).join('、')}などが人気です。`}/><FAQ q={`${cat}スクールの月謝は？`} a={`月謝相場は${info.fee}です。`}/>{cat==="ダンス"&&<FAQ q="リディアダンスアカデミーの茨木市の教室は？" a="彩都西校の1校です。初回体験無料。"/>}</div></section>
 
         <section style={{background:"#f8fafd",padding:"32px 20px",borderTop:"1px solid #f0f0f0"}}><div style={{maxWidth:1100,margin:"0 auto"}}>
       <h2 style={{fontSize:20,fontWeight:900,color:"#1a1a2e",marginBottom:14}}>📍 茨木市の子供ダンス習い事事情</h2>
@@ -98,7 +98,7 @@ export default function App(){
         <a href="/blog/osaka-kids-dance-school-ranking" style={{fontSize:14,fontWeight:700,color:"#1565C0",textDecoration:"none"}}>→ 大阪のキッズダンス教室おすすめランキングを見る</a>
       </div>
       <h3 style={{fontSize:17,fontWeight:900,color:"#1a1a2e",marginBottom:14}}>❓ 茨木市のダンス教室 よくある質問</h3>
-      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 茨木市でおすすめのダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが市内に展開しています。プロダンサー講師200名以上が在籍し、3歳から通えるリトルクラスが充実しています。初回体験は無料です。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 茨木市の子供ダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝相場は5,000〜9,000円です。入会金・発表会費用などが別途かかる場合があります。複数スクールの体験レッスンを受けて比較検討するのがおすすめです。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 茨木市でヒップホップダンスを子供に習わせたいのですが？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. ヒップホップは子供ダンスで最も人気のジャンルです。リディアダンスアカデミーではヒップホップ・ロック・ジャズなど複数ジャンルを学べます。体験で実際のクラス内容を確認しましょう。</div></div>
+      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 茨木市でおすすめのダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが市内に展開しています。プロダンサー講師200名以上が在籍し、小学生から通えます。初回体験は無料です。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 茨木市の子供ダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝相場は5,000〜9,000円です。入会金・発表会費用などが別途かかる場合があります。複数スクールの体験レッスンを受けて比較検討するのがおすすめです。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 茨木市でヒップホップダンスを子供に習わせたいのですが？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. ヒップホップは子供ダンスで最も人気のジャンルです。リディアダンスアカデミーではヒップホップ・ロック・ジャズなど複数ジャンルを学べます。体験で実際のクラス内容を確認しましょう。</div></div>
     </div></section>
 <section style={{background:"#fff",padding:"36px 20px",borderTop:"1px solid #eee"}}><div style={{maxWidth:1100,margin:"0 auto"}}>
       <h2 style={{fontSize:20,fontWeight:900,color:"#1a1a2e",marginBottom:18}}>💡 茨木市でダンス教室を選ぶポイント</h2>

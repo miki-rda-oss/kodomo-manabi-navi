@@ -9,7 +9,7 @@ const S = {
       tags:["初心者クラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["ヒップホップ","ジャズ","ロック","K-POP","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"武蔵浦和校",ad:"さいたま市南区白幡5丁目",st:"武蔵浦和駅より徒歩5分",url:"https://re-dia.jp/musashiurawa/"}],
+      locs:[{n:"武蔵浦和校",ad:"さいたま市南区内谷7丁目9-1 STUDIO make over内 Wルーム",st:"JR埼京線・武蔵野線「武蔵浦和駅」から徒歩16分",url:"https://re-dia.jp/musashiurawa/"}],
       revs:[{g:"女の子",a:"5歳〜",l:"武蔵浦和校",t:"先生たちはみんな優しくて毎週楽しみに通っています。ダンスだけでなく人としても成長しました。"},{g:"女の子",a:"8歳〜",l:"武蔵浦和校",t:"DANCEを始めてから人前で堂々と自分の思いを伝えられるようになりました。"}],
       color:"#E53935",emoji:"🏆"},
     { id:"dx5",name:"BAMBI DANCE",rating:4.3,rc:42,age:"3歳〜大人",desc:"全国展開のマンツーマン・少人数制ダンススクール。完全個別対応で初心者から上級者まで対応。さいたま市に1校。",courses:[{n:"キッズダンス",p:null,a:"3歳〜12歳"},{n:"ストリートダンス",p:null,a:"中学生〜"}],locs:[{n:"BAMBI DANCE 浦和",ad:"埼玉県さいたま市浦和区高砂2-6-13あずさビルB1",st:"浦和駅近く"}],revs:[{g:"女の子",a:"5歳〜",l:"BAMBI DANCE 浦和",t:"マンツーマンで丁寧に教えてもらえます。子どもも楽しんでいます。"}],color:"#F48FB1",emoji:"🌸"},
@@ -42,7 +42,7 @@ const S = {
       tags:["K-POPクラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["K-POP","ヒップホップ","ジャズ","ロック","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"武蔵浦和校",ad:"さいたま市南区白幡5丁目",st:"武蔵浦和駅より徒歩5分",url:"https://re-dia.jp/musashiurawa/"}],
+      locs:[{n:"武蔵浦和校",ad:"さいたま市南区内谷7丁目9-1 STUDIO make over内 Wルーム",st:"JR埼京線・武蔵野線「武蔵浦和駅」から徒歩16分",url:"https://re-dia.jp/musashiurawa/"}],
       revs:[{g:"女の子",a:"8歳〜",l:"武蔵浦和校",t:"K-POPの曲で踊れるのがとても楽しい！毎週通うのが楽しみです。"},{g:"女の子",a:"10歳〜",l:"武蔵浦和校",t:"推しの振付を本格的に学べて最高！基礎もしっかり身につきました。"}],
       color:"#E53935",emoji:"🏆"},
   ],
@@ -100,7 +100,7 @@ export default function App(){
         <a href="/blog/kanto-kids-dance-school-ranking" style={{fontSize:14,fontWeight:700,color:"#1565C0",textDecoration:"none"}}>→ 関東のキッズダンス教室おすすめランキングを見る</a>
       </div>
       <h3 style={{fontSize:17,fontWeight:900,color:"#1a1a2e",marginBottom:14}}>❓ さいたま市南区のダンス教室 よくある質問</h3>
-      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. さいたま市南区でおすすめのダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが南浦和・武蔵浦和エリアに展開。3歳から通えるリトルクラスがあります。初回体験無料でお試しいただけます。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. さいたま市南区のダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝5,000〜11,000円程度が相場です。東京都心より若干リーズナブルな傾向があり、コスパよく本格的なダンスを習えます。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. さいたま市南区で何歳からダンスを習えますか？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 3歳から通えるスクールがあります。小学校低学年で始める子が最も多く、中学の必修ダンスを見越して始める保護者も増えています。</div></div>
+      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. さいたま市南区でおすすめのダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが武蔵浦和エリアに展開。3歳から通えるリトルクラスがあります。初回体験無料でお試しいただけます。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. さいたま市南区のダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝5,000〜11,000円程度が相場です。東京都心より若干リーズナブルな傾向があり、コスパよく本格的なダンスを習えます。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. さいたま市南区で何歳からダンスを習えますか？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 3歳から通えるスクールがあります。小学校低学年で始める子が最も多く、中学の必修ダンスを見越して始める保護者も増えています。</div></div>
     </div></section>
 <section style={{background:"#fff",padding:"36px 20px",borderTop:"1px solid #eee"}}><div style={{maxWidth:1100,margin:"0 auto"}}>
       <h2 style={{fontSize:20,fontWeight:900,color:"#1a1a2e",marginBottom:18}}>💡 さいたま市南区でダンス教室を選ぶポイント</h2>

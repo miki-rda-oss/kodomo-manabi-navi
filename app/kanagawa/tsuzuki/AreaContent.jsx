@@ -5,12 +5,12 @@ const CAT_SLUG={"ダンス":"dance","K-POP":"kpop","スイミング":"swimming",
 const S = {
   "ダンス": [
     { id:"d0",name:"リディアダンスアカデミー",rating:4.8,rc:45,age:"3歳〜15歳",featured:true,url:"https://re-dia.jp/kitayamata/",
-      desc:"初心者クラスが充実した3歳から学べるキッズダンススクール。現役プロダンサー講師200名以上在籍。全国100校以上展開。横浜市都筑区に2校。",
+      desc:"初心者クラスが充実した3歳から学べるキッズダンススクール。現役プロダンサー講師200名以上在籍。全国100校以上展開。横浜市都筑区に1校。",
       tags:["初心者クラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["ヒップホップ","ジャズ","ロック","K-POP","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"北山田校",ad:"横浜市都筑区南山田3-1-23",st:"北山田駅より徒歩5分",url:"https://re-dia.jp/kitayamata/"},{n:"センター北校",ad:"横浜市都筑区中川中央1丁目",st:"センター北駅より徒歩3分",url:"https://re-dia.jp/centerkita/"}],
-      revs:[{g:"女の子",a:"5歳〜",l:"北山田校",t:"先生たちはみんな優しくて毎週楽しみに通っています。ダンスだけでなく人としても成長しました。"},{g:"女の子",a:"8歳〜",l:"センター北校",t:"DANCEを始めてから人前で堂々と自分の思いを伝えられるようになりました。"}],
+      locs:[{n:"北山田校",ad:"横浜市都筑区南山田3丁目1-23",st:"横浜市営地下「北山田駅」から徒歩8分",url:"https://re-dia.jp/kitayamata/"}],
+      revs:[{g:"女の子",a:"5歳〜",l:"北山田校",t:"先生たちはみんな優しくて毎週楽しみに通っています。ダンスだけでなく人としても成長しました。"}],
       color:"#E53935",emoji:"🏆"},
     { id:"d4",name:"エイベックス・ダンスマスター",rating:4.6,rc:45,age:"3歳〜15歳",desc:"エイベックス所属プロダンサー監修。本格的なストリートダンスを全国展開。横浜市都筑区に1校展開中。",courses:[{n:"キッズダンス",p:null,a:"3歳〜6歳"},{n:"スタンダード",p:null,a:"7歳〜15歳"}],locs:[{n:"都筑ヶ丘幼稚園",ad:"神奈川県横浜市都筑区川和町2699",st:"市営地下鉄グリーンライン川和町駅より徒歩約10分"}],revs:[{g:"女の子",a:"5歳〜",l:"都筑ヶ丘幼稚園",t:"プロのダンサー監修で本格的なダンスが習えます。楽しく通っています。"}],color:"#6200EA",emoji:"🎤"},
     { id:"dx7",name:"NAYUTAS",rating:4.4,rc:38,age:"3歳〜大人",desc:"ボイス・ダンス・楽器の総合スクール。全国150校以上展開。横浜市都筑区に1校展開中。",courses:[{n:"ダンスコース",p:null,a:"3歳〜"},{n:"ボイスコース",p:null,a:"3歳〜"}],locs:[{n:"NAYUTASセンター北校",ad:"神奈川県横浜市都筑区中川中央1-28-11 平本ビル5F",st:"センター北駅より徒歩3分"}],revs:[{g:"女の子",a:"5歳〜",l:"NAYUTASセンター北校",t:"ダンスもボーカルも同じ場所で学べて、子どもが楽しく通っています。先生が優しいです。"}],color:"#0288D1",emoji:"🎵"},
@@ -38,12 +38,12 @@ const S = {
   ],
   "K-POP": [
     { id:"kp0",name:"リディアダンスアカデミー",rating:4.8,rc:45,age:"3歳〜15歳",featured:true,url:"https://re-dia.jp/kitayamata/",
-      desc:"K-POPダンスクラスも充実！最新の楽曲で楽しくダンス。プロ講師200名以上在籍、全国100校以上。横浜市都筑区に2校。",
+      desc:"K-POPダンスクラスも充実！最新の楽曲で楽しくダンス。プロ講師200名以上在籍、全国100校以上。横浜市都筑区に1校。",
       tags:["K-POPクラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["K-POP","ヒップホップ","ジャズ","ロック","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"北山田校",ad:"横浜市都筑区南山田3-1-23",st:"北山田駅より徒歩5分",url:"https://re-dia.jp/kitayamata/"},{n:"センター北校",ad:"横浜市都筑区中川中央1丁目",st:"センター北駅より徒歩3分",url:"https://re-dia.jp/centerkita/"}],
-      revs:[{g:"女の子",a:"8歳〜",l:"北山田校",t:"K-POPの曲で踊れるのがとても楽しい！毎週通うのが楽しみです。"},{g:"女の子",a:"10歳〜",l:"センター北校",t:"推しの振付を本格的に学べて最高！基礎もしっかり身につきました。"}],
+      locs:[{n:"北山田校",ad:"横浜市都筑区南山田3丁目1-23",st:"横浜市営地下「北山田駅」から徒歩8分",url:"https://re-dia.jp/kitayamata/"}],
+      revs:[{g:"女の子",a:"8歳〜",l:"北山田校",t:"K-POPの曲で踊れるのがとても楽しい！毎週通うのが楽しみです。"}],
       color:"#E53935",emoji:"🏆"},
   ],
   "リトミック": [
@@ -68,7 +68,7 @@ const CATS = [
 ];
 
 const INFO = {
-  "ダンス":{fee:"5,000〜10,000円",age:"3歳〜",skills:"リズム感・柔軟性・集中力・協調性",desc:"中学校で必修化されたダンス。横浜市都筑区ではリディアダンスアカデミーが2校を展開し、初心者クラスが充実しています。"},
+  "ダンス":{fee:"5,000〜10,000円",age:"3歳〜",skills:"リズム感・柔軟性・集中力・協調性",desc:"中学校で必修化されたダンス。横浜市都筑区ではリディアダンスアカデミーが1校を展開し、初心者クラスが充実しています。"},
   "サッカー":{fee:"3,000〜8,000円",age:"3歳〜",skills:"体力・瞬発力・協調性・判断力",desc:"チームプレーで協調性が身につく人気スポーツ。横浜市都筑区にも多数のスクールがあります。"},
   "英語・英会話":{fee:"8,000〜15,000円",age:"1歳半〜",skills:"リスニング・発音・異文化理解",desc:"幼少期からの英語教育は発音やリスニング力の向上に効果的です。"},
   "ピアノ":{fee:"6,000〜10,000円",age:"3歳〜",skills:"音感・集中力・忍耐力・表現力",desc:"両手を別々に動かすピアノは脳の発達に効果的。忍耐力も育ちます。"},
@@ -186,7 +186,7 @@ export default function App(){
       <FAQ q={`横浜市都筑区で人気の${cat}スクールは？`} a={`横浜市都筑区で人気の${cat}スクールは${schools.slice(0,3).map(s=>`${s.name}（${s.rating?s.rating+'点':'-'}）`).join('、')}などがあります。`}/>
       <FAQ q={`${cat}スクールの月謝はいくら？`} a={`横浜市都筑区の${cat}スクールの月謝相場は${info.fee}です。`}/>
       <FAQ q={`子どもに${cat}を習わせるメリットは？`} a={`${info.skills}などが身につきます。${info.desc}`}/>
-      {cat==="ダンス"&&<FAQ q="リディアダンスアカデミーの横浜市都筑区の教室は？" a="横浜市都筑区には北山田校、センター北校の2校があります。初回体験無料です。"/>}
+      {cat==="ダンス"&&<FAQ q="リディアダンスアカデミーの横浜市都筑区の教室は？" a="横浜市都筑区には北山田校の1校があります。初回体験無料です。"/>}
     </div></section>
 
 
@@ -198,7 +198,7 @@ export default function App(){
         <a href="/blog/kanto-kids-dance-school-ranking" style={{fontSize:14,fontWeight:700,color:"#1565C0",textDecoration:"none"}}>→ 関東のキッズダンス教室おすすめランキングを見る</a>
       </div>
       <h3 style={{fontSize:17,fontWeight:900,color:"#1a1a2e",marginBottom:14}}>❓ 都筑区のダンス教室 よくある質問</h3>
-      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 都筑区（センター北・南）でおすすめのダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーがセンター北・センター南エリアに展開。3歳から通えるリトルクラスがあり、初回体験無料です。港北ニュータウンは子育て環境が充実しています。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 都筑区のダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝7,000〜14,000円程度が相場です。センター北・南エリアは横浜市内でも特に習い事需要が高く、質の高いスクールが集まっています。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 都筑区で3歳の子供のダンス習い事は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 3歳から通えるリトルクラスがあります。リディアダンスアカデミーの「リトルクラス」は3〜6歳を対象に、音楽に合わせて楽しく体を動かすことから始めます。初回体験は無料です。</div></div>
+      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 都筑区（センター北・南）でおすすめのダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが北山田エリアに展開。3歳から通えるリトルクラスがあり、初回体験無料です。港北ニュータウンは子育て環境が充実しています。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 都筑区のダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝7,000〜14,000円程度が相場です。センター北・南エリアは横浜市内でも特に習い事需要が高く、質の高いスクールが集まっています。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 都筑区で3歳の子供のダンス習い事は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 3歳から通えるリトルクラスがあります。リディアダンスアカデミーの「リトルクラス」は3〜6歳を対象に、音楽に合わせて楽しく体を動かすことから始めます。初回体験は無料です。</div></div>
     </div></section>
 <section style={{background:"#fff",padding:"36px 20px",borderTop:"1px solid #eee"}}><div style={{maxWidth:1100,margin:"0 auto"}}>
       <h2 style={{fontSize:20,fontWeight:900,color:"#1a1a2e",marginBottom:18}}>💡 横浜市都筑区でダンス教室を選ぶポイント</h2>

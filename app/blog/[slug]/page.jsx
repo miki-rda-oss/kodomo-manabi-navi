@@ -230,7 +230,7 @@ function renderBlock(block, i) {
           <div style={{ fontSize: 15, color: "#fff", marginBottom: 12, fontWeight: 700 }}>
             🎉 初回無料体験レッスン受付中！
           </div>
-          <a href={block.url || "https://re-dia.jp/trial/"} target="_blank" rel="noopener noreferrer"
+          <a href={block.url || "https://re-dia.jp/contact"} target="_blank" rel="noopener noreferrer"
             style={{ display: "inline-block", background: "#fff", color: "#E53935", fontWeight: 900, fontSize: 15, padding: "14px 32px", borderRadius: 12, textDecoration: "none", boxShadow: "0 4px 20px rgba(0,0,0,.2)" }}>
             {block.text}
           </a>

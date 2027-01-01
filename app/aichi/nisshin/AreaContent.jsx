@@ -9,7 +9,7 @@ const S = {
       tags:["初心者クラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["ヒップホップ","ジャズ","ロック","K-POP","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"日進校",ad:"日進市栄3丁目",st:"日進駅より徒歩5分",url:"https://re-dia.jp/nissin/"}],
+      locs:[{n:"日進校",ad:"日進市栄2丁目201",st:"名鉄豊田線日進駅 徒歩６分",url:"https://re-dia.jp/nissin/"}],
       revs:[{g:"女の子",a:"5歳〜",l:"日進校",t:"先生たちはみんな優しくて毎週楽しみに通っています。ダンスだけでなく人としても成長しました。"},{g:"女の子",a:"8歳〜",l:"日進校",t:"DANCEを始めてから人前で堂々と自分の思いを伝えられるようになりました。"}],
       color:"#E53935",emoji:"🏆"},
     { id:"d2",name:"セイハダンスアカデミー",rating:4.4,rc:132,age:"2歳〜15歳",desc:"パパイヤ鈴木氏監修。少人数制レッスンで一人ひとりを大切に指導。日進市に1校展開中。",courses:[{n:"キッズ（幼児）",p:null,a:"2歳〜5歳"},{n:"レギュラー（入門）",p:null,a:"6歳〜10歳"}],locs:[{n:"プライムツリー赤池",ad:"愛知県日進市赤池町箕ノ手1",st:"名古屋市営地下鉄赤池駅より徒歩約3分"}],revs:[{g:"女の子",a:"4歳〜",l:"プライムツリー赤池",t:"発表会で大勢の前で踊る機会があり自信がつきました。"}],color:"#E91E63",emoji:"🌟"},
@@ -41,7 +41,7 @@ const S = {
       tags:["K-POPクラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["K-POP","ヒップホップ","ジャズ","ロック","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"日進校",ad:"日進市栄3丁目",st:"日進駅より徒歩5分",url:"https://re-dia.jp/nissin/"}],
+      locs:[{n:"日進校",ad:"日進市栄2丁目201",st:"名鉄豊田線日進駅 徒歩６分",url:"https://re-dia.jp/nissin/"}],
       revs:[{g:"女の子",a:"8歳〜",l:"日進校",t:"K-POPの曲で踊れるのがとても楽しい！毎週通うのが楽しみです。"},{g:"女の子",a:"10歳〜",l:"日進校",t:"推しの振付を本格的に学べて最高！基礎もしっかり身につきました。"}],
       color:"#E53935",emoji:"🏆"},
   ],
@@ -99,7 +99,7 @@ export default function App(){
         <a href="/blog/kids-dance-age-guide" style={{fontSize:14,fontWeight:700,color:"#1565C0",textDecoration:"none"}}>→ 子供のダンス習い事 何歳から始める？完全ガイド</a>
       </div>
       <h3 style={{fontSize:17,fontWeight:900,color:"#1a1a2e",marginBottom:14}}>❓ 日進市のダンス教室 よくある質問</h3>
-      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 日進市でおすすめのダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが日進・赤池エリアに展開。3歳から通えるリトルクラスがあり、初回体験無料です。赤池・日進駅周辺のスクールがアクセス便利です。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 日進市のダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝5,000〜9,000円が相場です。名古屋郊外エリアは都心より比較的リーズナブルです。トータルコスト（入会金・発表会費用含む）も事前確認しましょう。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 日進市で何歳からダンスを習えますか？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 3歳から通えるスクールがあります。運動能力が発達する3〜4歳からのスタートがおすすめで、楽しみながらリズム感と柔軟性が身につきます。</div></div>
+      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 日進市でおすすめのダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが日進エリアに展開。3歳から通えるリトルクラスがあり、初回体験無料です。赤池・日進駅周辺のスクールがアクセス便利です。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 日進市のダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝5,000〜9,000円が相場です。名古屋郊外エリアは都心より比較的リーズナブルです。トータルコスト（入会金・発表会費用含む）も事前確認しましょう。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 日進市で何歳からダンスを習えますか？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 3歳から通えるスクールがあります。運動能力が発達する3〜4歳からのスタートがおすすめで、楽しみながらリズム感と柔軟性が身につきます。</div></div>
     </div></section>
 <section style={{background:"#fff",padding:"36px 20px",borderTop:"1px solid #eee"}}><div style={{maxWidth:1100,margin:"0 auto"}}>
       <h2 style={{fontSize:20,fontWeight:900,color:"#1a1a2e",marginBottom:18}}>💡 日進市でダンス教室を選ぶポイント</h2>

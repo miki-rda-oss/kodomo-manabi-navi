@@ -9,7 +9,7 @@ const S = {
       tags:["初心者クラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["ヒップホップ","ジャズ","ロック","K-POP","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"豊中校",ad:"豊中市曽根東町1丁目",st:"曽根駅より徒歩3分",url:"https://re-dia.jp/toyonakasone/"},{n:"豊中緑丘校",ad:"豊中市緑丘3丁目6-1",st:"阪急バス「緑丘」下車 徒歩5分",url:"https://re-dia.jp/toyonakamidorigaoka/"}],
+      locs:[{n:"豊中校",ad:"豊中市曽根東町1丁目2-3 曽根HSビル2階",st:"阪急宝塚線 曽根駅 （徒歩２分）",url:"https://re-dia.jp/toyonakasone/"},{n:"豊中緑丘校",ad:"豊中市緑丘3丁目6-1",st:"阪急バス「豊中不動尊前」または「緑丘」下車 徒歩5分",url:"https://re-dia.jp/toyonakamidorigaoka/"}],
       revs:[{g:"女の子",a:"5歳〜",l:"豊中校",t:"先生たちはみんな優しくて、ハロウィンやクリスマスの特別レッスンも楽しいです！"},{g:"女の子",a:"7歳〜",l:"豊中緑丘校",t:"DANCEを始めてから人前で堂々と物事をやってのける度胸がつきました。やればできるという自信に繋がっています。"}],
       color:"#E53935",emoji:"🏆"},
     { id:"d4",name:"エイベックス・ダンスマスター",rating:4.6,rc:45,age:"3歳〜15歳",desc:"エイベックス所属プロダンサー監修。本格的なストリートダンスを全国展開。豊中市に1校展開中。",courses:[{n:"キッズダンス",p:null,a:"3歳〜6歳"},{n:"スタンダード",p:null,a:"7歳〜15歳"}],locs:[{n:"エイベックス・ダンスマスター豊中校",ad:"大阪府豊中市岡上の町2-1-8",st:"阪急豊中駅より徒歩約3分"}],revs:[{g:"女の子",a:"5歳〜",l:"エイベックス・ダンスマスター豊中校",t:"プロのダンサー監修で本格的なダンスが習えます。楽しく通っています。"}],color:"#6200EA",emoji:"🎤"},
@@ -45,7 +45,7 @@ const S = {
       tags:["K-POPクラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["K-POP","ヒップホップ","ジャズ","ロック","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"豊中校",ad:"豊中市曽根東町1丁目",st:"曽根駅より徒歩3分",url:"https://re-dia.jp/toyonakasone/"},{n:"豊中緑丘校",ad:"豊中市緑丘3丁目6-1",st:"阪急バス「緑丘」下車 徒歩5分",url:"https://re-dia.jp/toyonakamidorigaoka/"}],
+      locs:[{n:"豊中校",ad:"豊中市曽根東町1丁目2-3 曽根HSビル2階",st:"阪急宝塚線 曽根駅 （徒歩２分）",url:"https://re-dia.jp/toyonakasone/"},{n:"豊中緑丘校",ad:"豊中市緑丘3丁目6-1",st:"阪急バス「豊中不動尊前」または「緑丘」下車 徒歩5分",url:"https://re-dia.jp/toyonakamidorigaoka/"}],
       revs:[{g:"女の子",a:"8歳〜",l:"豊中校",t:"K-POPの曲で踊れるのがとても楽しい！先生も優しくて毎週通うのが楽しみです。"},{g:"女の子",a:"10歳〜",l:"豊中緑丘校",t:"推しの振付を本格的に学べて最高！ダンスの基礎もしっかり身につきました。"}],
       color:"#E53935",emoji:"🏆"},
   ],
@@ -190,7 +190,7 @@ export default function App(){
       <FAQ q={`豊中市で人気の${cat}スクールは？`} a={`豊中市で人気の${cat}スクールは${schools.slice(0,3).map(s=>`${s.name}（${s.rating?s.rating+'点':'-'}）`).join('、')}などがあります。ぜひ体験レッスンにご参加ください。`}/>
       <FAQ q={`${cat}スクールの月謝はいくら？`} a={`豊中市の${cat}スクールの月謝相場は${info.fee}です。入会金等は各スクールにお問い合わせください。`}/>
       <FAQ q={`子どもに${cat}を習わせるメリットは？`} a={`${info.skills}などのスキルが身につきます。${info.desc}`}/>
-      {cat==="ダンス"&&<FAQ q="リディアダンスアカデミーの豊中市内の教室は？" a="豊中市内には「豊中校」（曽根駅より徒歩3分）と「豊中緑丘校」（緑丘3丁目6-1）の2校があります。初回体験無料です。"/>}
+      {cat==="ダンス"&&<FAQ q="リディアダンスアカデミーの豊中市内の教室は？" a="豊中市内には「豊中校」（曽根駅から徒歩2分）と「豊中緑丘校」（緑丘3丁目6-1）の2校があります。初回体験無料です。"/>}
     </div></section>
 
 
@@ -202,7 +202,7 @@ export default function App(){
         <a href="/blog/osaka-kids-dance-school-ranking" style={{fontSize:14,fontWeight:700,color:"#1565C0",textDecoration:"none"}}>→ 大阪のキッズダンス教室おすすめランキングを見る</a>
       </div>
       <h3 style={{fontSize:17,fontWeight:900,color:"#1a1a2e",marginBottom:14}}>❓ 豊中市のダンス教室 よくある質問</h3>
-      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 豊中市でおすすめのダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが千里中央エリアに展開しています。3歳から通えるリトルクラスと小学生向けキッズクラスがあり、初回体験無料で気軽にスタートできます。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 豊中市のダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝相場は5,000〜10,000円程度です。スクールによってはファミリー割引や兄弟割引がある場合もあります。体験レッスン時に費用体系を詳しく確認しましょう。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 豊中市で土日にダンスを習える教室はありますか？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. はい、多くのスクールが土日クラスを設けています。共働き家庭でも通いやすい週末クラスの有無は、体験予約時にスタッフに確認してみてください。</div></div>
+      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 豊中市でおすすめのダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが曽根・緑丘エリアに展開しています。3歳から通えるリトルクラスと小学生向けキッズクラスがあり、初回体験無料で気軽にスタートできます。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 豊中市のダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝相場は5,000〜10,000円程度です。スクールによってはファミリー割引や兄弟割引がある場合もあります。体験レッスン時に費用体系を詳しく確認しましょう。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 豊中市で土日にダンスを習える教室はありますか？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. はい、多くのスクールが土日クラスを設けています。共働き家庭でも通いやすい週末クラスの有無は、体験予約時にスタッフに確認してみてください。</div></div>
     </div></section>
 <section style={{background:"#fff",padding:"36px 20px",borderTop:"1px solid #eee"}}><div style={{maxWidth:1100,margin:"0 auto"}}>
       <h2 style={{fontSize:20,fontWeight:900,color:"#1a1a2e",marginBottom:18}}>💡 豊中市でダンス教室を選ぶポイント</h2>

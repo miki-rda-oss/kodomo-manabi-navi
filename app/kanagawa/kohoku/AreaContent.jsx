@@ -9,7 +9,7 @@ const S = {
       tags:["初心者クラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["ヒップホップ","ジャズ","ロック","K-POP","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"日吉校",ad:"横浜市港北区日吉本町1丁目",st:"日吉駅より徒歩5分",url:"https://re-dia.jp/hiyoshi/"}],
+      locs:[{n:"日吉校",ad:"横浜市港北区日吉本町1丁目19-11 2階 Lanikai Hula Studio内",st:"東急東横線「日吉駅」徒歩3分",url:"https://re-dia.jp/hiyoshi/"}],
       revs:[{g:"女の子",a:"5歳〜",l:"日吉校",t:"先生たちはみんな優しくて毎週楽しみに通っています。ダンスだけでなく人としても成長しました。"},{g:"女の子",a:"8歳〜",l:"日吉校",t:"DANCEを始めてから人前で堂々と自分の思いを伝えられるようになりました。"}],
       color:"#E53935",emoji:"🏆"},
     { id:"d4",name:"エイベックス・ダンスマスター",rating:4.6,rc:45,age:"3歳〜15歳",desc:"エイベックス所属プロダンサー監修。本格的なストリートダンスを全国展開。横浜市港北区に1校展開中。",courses:[{n:"キッズダンス",p:null,a:"3歳〜6歳"},{n:"スタンダード",p:null,a:"7歳〜15歳"}],locs:[{n:"studio METRO Tsunashima",ad:"神奈川県横浜市港北区綱島東1-3-9",st:"東急東横線綱島駅より徒歩約3分"}],revs:[{g:"女の子",a:"5歳〜",l:"studio METRO Tsunashima",t:"プロのダンサー監修で本格的なダンスが習えます。楽しく通っています。"}],color:"#6200EA",emoji:"🎤"},
@@ -43,7 +43,7 @@ const S = {
       tags:["K-POPクラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["K-POP","ヒップホップ","ジャズ","ロック","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"日吉校",ad:"横浜市港北区日吉本町1丁目",st:"日吉駅より徒歩5分",url:"https://re-dia.jp/hiyoshi/"}],
+      locs:[{n:"日吉校",ad:"横浜市港北区日吉本町1丁目19-11 2階 Lanikai Hula Studio内",st:"東急東横線「日吉駅」徒歩3分",url:"https://re-dia.jp/hiyoshi/"}],
       revs:[{g:"女の子",a:"8歳〜",l:"日吉校",t:"K-POPの曲で踊れるのがとても楽しい！毎週通うのが楽しみです。"},{g:"女の子",a:"10歳〜",l:"日吉校",t:"推しの振付を本格的に学べて最高！基礎もしっかり身につきました。"}],
       color:"#E53935",emoji:"🏆"},
   ],
@@ -199,7 +199,7 @@ export default function App(){
         <a href="/blog/kanto-kids-dance-school-ranking" style={{fontSize:14,fontWeight:700,color:"#1565C0",textDecoration:"none"}}>→ 関東のキッズダンス教室おすすめランキングを見る</a>
       </div>
       <h3 style={{fontSize:17,fontWeight:900,color:"#1a1a2e",marginBottom:14}}>❓ 港北区のダンス教室 よくある質問</h3>
-      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 港北区でおすすめのダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが日吉・新横浜エリアに展開しています。3歳から通えるリトルクラスがあり、初回体験無料で始められます。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 港北区のダンス教室の月謝相場は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝7,000〜14,000円程度が相場です。日吉・綱島エリアは横浜市内でも教育熱心なファミリーが多く、質の高いスクールが揃っています。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 港北区で3歳からダンスを始められますか？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. はい、3歳から通えるリトルクラスを設けているスクールがあります。リディアダンスアカデミーは3〜6歳向けのリトルクラスで楽しみながらダンスの基礎を学べます。</div></div>
+      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 港北区でおすすめのダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが日吉エリアに展開しています。3歳から通えるリトルクラスがあり、初回体験無料で始められます。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 港北区のダンス教室の月謝相場は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝7,000〜14,000円程度が相場です。日吉・綱島エリアは横浜市内でも教育熱心なファミリーが多く、質の高いスクールが揃っています。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 港北区で3歳からダンスを始められますか？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. はい、3歳から通えるリトルクラスを設けているスクールがあります。リディアダンスアカデミーは3〜6歳向けのリトルクラスで楽しみながらダンスの基礎を学べます。</div></div>
     </div></section>
 <section style={{background:"#fff",padding:"36px 20px",borderTop:"1px solid #eee"}}><div style={{maxWidth:1100,margin:"0 auto"}}>
       <h2 style={{fontSize:20,fontWeight:900,color:"#1a1a2e",marginBottom:18}}>💡 横浜市港北区でダンス教室を選ぶポイント</h2>

@@ -4,12 +4,12 @@ const CAT_SLUG={"ダンス":"dance","K-POP":"kpop","スイミング":"swimming",
 
 const S = {
   "ダンス": [
-    { id:"d0",name:"リディアダンスアカデミー",rating:4.8,rc:45,age:"3歳〜15歳",featured:true,url:"https://re-dia.jp/tenpaku/",
-      desc:"初心者クラスが充実した3歳から学べるキッズダンススクール。現役プロダンサー講師200名以上在籍。全国100校以上展開。名古屋市天白区に1校。",
+    { id:"d0",name:"リディアダンスアカデミー",rating:4.8,rc:45,age:"小学生〜",featured:true,url:"https://re-dia.jp/tenpaku/",
+      desc:"初心者クラスが充実した小学生から学べるキッズダンススクール。現役プロダンサー講師200名以上在籍。全国100校以上展開。名古屋市天白区に1校。",
       tags:["初心者クラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["ヒップホップ","ジャズ","ロック","K-POP","ブレイクダンス","ポップ","ワック"],
-      courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"天白校",ad:"名古屋市天白区植田3丁目",st:"植田駅より徒歩5分",url:"https://re-dia.jp/tenpaku/"}],
+      courses:[{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
+      locs:[{n:"天白校",ad:"名古屋市天白区植田西2-208 B-ST内 2階",st:"名古屋市営地下鉄 鶴舞線 「塩釜口」駅より徒歩9分",url:"https://re-dia.jp/tenpaku/"}],
       revs:[{g:"女の子",a:"5歳〜",l:"天白校",t:"先生たちはみんな優しくて毎週楽しみに通っています。ダンスだけでなく人としても成長しました。"},{g:"女の子",a:"8歳〜",l:"天白校",t:"DANCEを始めてから人前で堂々と自分の思いを伝えられるようになりました。"}],
       color:"#E53935",emoji:"🏆"},
   ],
@@ -35,12 +35,12 @@ const S = {
     { id:"k1",name:"極真会館 名古屋市天白区道場",rating:4.5,rc:35,age:"4歳〜",desc:"礼儀作法と強い心を育てる伝統的な空手教育。",courses:[{n:"少年部",p:7700,a:"4歳〜12歳"}],locs:[{n:"名古屋市天白区道場",ad:"愛知県名古屋市天白区",st:"最寄駅より徒歩5分"}],revs:[{g:"男の子",a:"5歳〜",l:"名古屋市天白区道場",t:"粘り強さが身につきました。"}],color:"#F44336",emoji:"🥋"},
   ],
   "K-POP": [
-    { id:"kp0",name:"リディアダンスアカデミー",rating:4.8,rc:45,age:"3歳〜15歳",featured:true,url:"https://re-dia.jp/tenpaku/",
+    { id:"kp0",name:"リディアダンスアカデミー",rating:4.8,rc:45,age:"小学生〜",featured:true,url:"https://re-dia.jp/tenpaku/",
       desc:"K-POPダンスクラスも充実！プロ講師200名以上在籍、全国100校以上。名古屋市天白区に1校。",
       tags:["K-POPクラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["K-POP","ヒップホップ","ジャズ","ロック","ブレイクダンス","ポップ","ワック"],
-      courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"天白校",ad:"名古屋市天白区植田3丁目",st:"植田駅より徒歩5分",url:"https://re-dia.jp/tenpaku/"}],
+      courses:[{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
+      locs:[{n:"天白校",ad:"名古屋市天白区植田西2-208 B-ST内 2階",st:"名古屋市営地下鉄 鶴舞線 「塩釜口」駅より徒歩9分",url:"https://re-dia.jp/tenpaku/"}],
       revs:[{g:"女の子",a:"8歳〜",l:"天白校",t:"K-POPの曲で踊れるのがとても楽しい！毎週通うのが楽しみです。"},{g:"女の子",a:"10歳〜",l:"天白校",t:"推しの振付を本格的に学べて最高！基礎もしっかり身につきました。"}],
       color:"#E53935",emoji:"🏆"},
   ],
@@ -98,7 +98,7 @@ export default function App(){
         <a href="/blog/kids-dance-age-guide" style={{fontSize:14,fontWeight:700,color:"#1565C0",textDecoration:"none"}}>→ 子供のダンス習い事 何歳から始める？完全ガイド</a>
       </div>
       <h3 style={{fontSize:17,fontWeight:900,color:"#1a1a2e",marginBottom:14}}>❓ 名古屋市天白区のダンス教室 よくある質問</h3>
-      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 天白区でおすすめのキッズダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが天白区に展開。3歳から通えるリトルクラスがあります。地下鉄植田・原エリアのスクールはアクセスが便利です。初回体験無料。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 天白区のダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝5,500〜10,000円程度が相場です。名古屋市内でも住宅地エリアの天白区はリーズナブルな傾向があります。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 天白区で何歳からダンスを始めるのがベストですか？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 3〜4歳から始めると自然にリズム感が身につきます。中学でダンスが必修化されているため、小学生のうちに基礎を学んでおくと大きなアドバンテージになります。</div></div>
+      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 天白区でおすすめのキッズダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが天白区に展開。小学生から通えます。地下鉄植田・原エリアのスクールはアクセスが便利です。初回体験無料。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 天白区のダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝5,500〜10,000円程度が相場です。名古屋市内でも住宅地エリアの天白区はリーズナブルな傾向があります。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 天白区で何歳からダンスを始めるのがベストですか？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 3〜4歳から始めると自然にリズム感が身につきます。中学でダンスが必修化されているため、小学生のうちに基礎を学んでおくと大きなアドバンテージになります。</div></div>
     </div></section>
 <section style={{background:"#fff",padding:"36px 20px",borderTop:"1px solid #eee"}}><div style={{maxWidth:1100,margin:"0 auto"}}>
       <h2 style={{fontSize:20,fontWeight:900,color:"#1a1a2e",marginBottom:18}}>💡 名古屋市天白区でダンス教室を選ぶポイント</h2>

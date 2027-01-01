@@ -9,7 +9,7 @@ const S = {
       tags:["初心者クラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["ヒップホップ","ジャズ","ロック","K-POP","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"東林間校",ad:"相模原市南区上鶴間1-22-7",st:"東林間駅より徒歩3分",url:"https://re-dia.jp/torinkan/"}],
+      locs:[{n:"東林間校",ad:"相模原市南区上鶴間1丁目22-7",st:"国道16号「中和田」交差点から左折",url:"https://re-dia.jp/torinkan/"}],
       revs:[{g:"女の子",a:"5歳〜",l:"東林間校",t:"先生たちはみんな優しくて毎週楽しみに通っています。ダンスだけでなく人としても成長しました。"},{g:"女の子",a:"8歳〜",l:"東林間校",t:"DANCEを始めてから人前で堂々と自分の思いを伝えられるようになりました。"}],
       color:"#E53935",emoji:"🏆"},
     { id:"d4",name:"エイベックス・ダンスマスター",rating:4.6,rc:45,age:"3歳〜15歳",desc:"エイベックス所属プロダンサー監修。本格的なストリートダンスを全国展開。相模原市に1校展開中。",courses:[{n:"キッズダンス",p:null,a:"3歳〜6歳"},{n:"スタンダード",p:null,a:"7歳〜15歳"}],locs:[{n:"スポーツクラブルネサンス橋本",ad:"神奈川県相模原市橋本3-3-1 SING橋本5F",st:"橋本駅北口より徒歩5分"}],revs:[{g:"女の子",a:"5歳〜",l:"スポーツクラブルネサンス橋本",t:"プロのダンサー監修で本格的なダンスが習えます。楽しく通っています。"}],color:"#6200EA",emoji:"🎤"},
@@ -42,7 +42,7 @@ const S = {
       tags:["K-POPクラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["K-POP","ヒップホップ","ジャズ","ロック","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"東林間校",ad:"相模原市南区上鶴間1-22-7",st:"東林間駅より徒歩3分",url:"https://re-dia.jp/torinkan/"}],
+      locs:[{n:"東林間校",ad:"相模原市南区上鶴間1丁目22-7",st:"国道16号「中和田」交差点から左折",url:"https://re-dia.jp/torinkan/"}],
       revs:[{g:"女の子",a:"8歳〜",l:"東林間校",t:"K-POPの曲で踊れるのがとても楽しい！毎週通うのが楽しみです。"},{g:"女の子",a:"10歳〜",l:"東林間校",t:"推しの振付を本格的に学べて最高！基礎もしっかり身につきました。"}],
       color:"#E53935",emoji:"🏆"},
   ],
@@ -100,7 +100,7 @@ export default function App(){
         <a href="/blog/kanto-kids-dance-school-ranking" style={{fontSize:14,fontWeight:700,color:"#1565C0",textDecoration:"none"}}>→ 関東のキッズダンス教室おすすめランキングを見る</a>
       </div>
       <h3 style={{fontSize:17,fontWeight:900,color:"#1a1a2e",marginBottom:14}}>❓ 相模原市のダンス教室 よくある質問</h3>
-      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 相模原市でおすすめの子供ダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが相模大野エリアに展開。3歳から通えるリトルクラスがあります。相模原・橋本エリアにも複数の選択肢があります。初回体験無料です。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 相模原市のダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝6,000〜12,000円程度が相場です。政令指定都市ながらリーズナブルな教室も多く、コスパよく習い事を始められます。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 相模原市でダンスの発表会に参加できますか？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. はい、年1〜2回の発表会を開催しているスクールがほとんどです。発表会は子供の成長を実感できる大切なイベントです。費用や頻度は体験レッスン時に確認しましょう。</div></div>
+      <div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 相模原市でおすすめの子供ダンス教室は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. リディアダンスアカデミーが東林間エリアに展開。3歳から通えるリトルクラスがあります。相模原・橋本エリアにも複数の選択肢があります。初回体験無料です。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 相模原市のダンス教室の月謝は？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. 月謝6,000〜12,000円程度が相場です。政令指定都市ながらリーズナブルな教室も多く、コスパよく習い事を始められます。</div></div><div style={{background:"#fff",border:"1px solid #e0e0e0",borderRadius:12,marginBottom:8}}><div style={{padding:"14px 18px",fontSize:14,fontWeight:600,color:"#333"}}>Q. 相模原市でダンスの発表会に参加できますか？</div><div style={{padding:"0 18px 14px",fontSize:14,color:"#666",lineHeight:1.8}}>A. はい、年1〜2回の発表会を開催しているスクールがほとんどです。発表会は子供の成長を実感できる大切なイベントです。費用や頻度は体験レッスン時に確認しましょう。</div></div>
     </div></section>
 <section style={{background:"#fff",padding:"36px 20px",borderTop:"1px solid #eee"}}><div style={{maxWidth:1100,margin:"0 auto"}}>
       <h2 style={{fontSize:20,fontWeight:900,color:"#1a1a2e",marginBottom:18}}>💡 相模原市でダンス教室を選ぶポイント</h2>

@@ -5,12 +5,12 @@ const CAT_SLUG={"ダンス":"dance","K-POP":"kpop","スイミング":"swimming",
 const S = {
   "ダンス": [
     { id:"d0",name:"リディアダンスアカデミー",rating:4.8,rc:45,age:"3歳〜15歳",featured:true,url:"https://re-dia.jp/keiseikoiwa/",
-      desc:"初心者クラスが充実した3歳から学べるキッズダンススクール。現役プロダンサー講師200名以上在籍。全国100校以上展開。江戸川区に2校。",
+      desc:"初心者クラスが充実した3歳から学べるキッズダンススクール。現役プロダンサー講師200名以上在籍。全国100校以上展開。江戸川区に3校。",
       tags:["初心者クラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["ヒップホップ","ジャズ","ロック","K-POP","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"京成小岩校",ad:"江戸川区北小岩6丁目",st:"京成小岩駅より徒歩3分",url:"https://re-dia.jp/keiseikoiwa/"},{n:"新小岩校",ad:"江戸川区松島3丁目",st:"新小岩駅より徒歩5分",url:"https://re-dia.jp/sinkoiwa/"}],
-      revs:[{g:"女の子",a:"5歳〜",l:"京成小岩校",t:"先生たちはみんな優しくて毎週楽しみに通っています。ダンスだけでなく人としても成長しました。"},{g:"女の子",a:"8歳〜",l:"新小岩校",t:"DANCEを始めてから人前で堂々と自分の思いを伝えられるようになりました。"}],
+      locs:[{n:"小岩校",ad:"江戸川区北小岩1丁目3-4 1F Dubway Dance Studio内Aスタジオ",st:"JR総武線「小岩駅」から徒歩8分",url:"https://re-dia.jp/koiwa/"},{n:"西葛西校",ad:"江戸川区西葛西6-16-1 BPRスクエア西葛西地下１階",st:"東京メトロ東西線「西葛西駅」から徒歩2分",url:"https://re-dia.jp/nishikasai/"},{n:"京成小岩校",ad:"江戸川区北小岩6丁目12-11 京成小岩北口共同店舗 アートMスタジオ内",st:"京成本線「京成小岩駅」から徒歩1分",url:"https://re-dia.jp/keiseikoiwa/"}],
+      revs:[{g:"女の子",a:"5歳〜",l:"京成小岩校",t:"先生たちはみんな優しくて毎週楽しみに通っています。ダンスだけでなく人としても成長しました。"}],
       color:"#E53935",emoji:"🏆"},
     { id:"d2",name:"セイハダンスアカデミー",rating:4.4,rc:132,age:"2歳〜15歳",desc:"パパイヤ鈴木氏監修。少人数制レッスンで一人ひとりを大切に指導。江戸川区に2校展開中。",courses:[{n:"キッズ（幼児）",p:null,a:"2歳〜5歳"},{n:"レギュラー（入門）",p:null,a:"6歳〜10歳"}],locs:[{n:"アリオ葛西",ad:"東京都江戸川区東葛西9-3-3",st:"東京メトロ葛西駅より徒歩約10分"},{n:"イオン葛西",ad:"東京都江戸川区西葛西3-9-19",st:"東京メトロ西葛西駅より徒歩約5分"}],revs:[{g:"女の子",a:"4歳〜",l:"アリオ葛西",t:"発表会で大勢の前で踊る機会があり自信がつきました。"}],color:"#E91E63",emoji:"🌟"},
   ],
@@ -37,12 +37,12 @@ const S = {
   ],
   "K-POP": [
     { id:"kp0",name:"リディアダンスアカデミー",rating:4.8,rc:45,age:"3歳〜15歳",featured:true,url:"https://re-dia.jp/keiseikoiwa/",
-      desc:"K-POPダンスクラスも充実！プロ講師200名以上在籍、全国100校以上。江戸川区に2校。",
+      desc:"K-POPダンスクラスも充実！プロ講師200名以上在籍、全国100校以上。江戸川区に3校。",
       tags:["K-POPクラス充実","全国100校以上","プロ講師200名以上","初回体験無料","少人数制"],
       genres:["K-POP","ヒップホップ","ジャズ","ロック","ブレイクダンス","ポップ","ワック"],
       courses:[{n:"リトルクラス",p:6600,a:"3歳〜6歳"},{n:"キッズクラス",p:7700,a:"小学生"},{n:"月会員プラン",p:7700,a:"全年齢"},{n:"受け放題プラン",p:27000,a:"全年齢"}],
-      locs:[{n:"京成小岩校",ad:"江戸川区北小岩6丁目",st:"京成小岩駅より徒歩3分",url:"https://re-dia.jp/keiseikoiwa/"},{n:"新小岩校",ad:"江戸川区松島3丁目",st:"新小岩駅より徒歩5分",url:"https://re-dia.jp/sinkoiwa/"}],
-      revs:[{g:"女の子",a:"8歳〜",l:"京成小岩校",t:"K-POPの曲で踊れるのがとても楽しい！毎週通うのが楽しみです。"},{g:"女の子",a:"10歳〜",l:"新小岩校",t:"推しの振付を本格的に学べて最高！基礎もしっかり身につきました。"}],
+      locs:[{n:"小岩校",ad:"江戸川区北小岩1丁目3-4 1F Dubway Dance Studio内Aスタジオ",st:"JR総武線「小岩駅」から徒歩8分",url:"https://re-dia.jp/koiwa/"},{n:"西葛西校",ad:"江戸川区西葛西6-16-1 BPRスクエア西葛西地下１階",st:"東京メトロ東西線「西葛西駅」から徒歩2分",url:"https://re-dia.jp/nishikasai/"},{n:"京成小岩校",ad:"江戸川区北小岩6丁目12-11 京成小岩北口共同店舗 アートMスタジオ内",st:"京成本線「京成小岩駅」から徒歩1分",url:"https://re-dia.jp/keiseikoiwa/"}],
+      revs:[{g:"女の子",a:"8歳〜",l:"京成小岩校",t:"K-POPの曲で踊れるのがとても楽しい！毎週通うのが楽しみです。"}],
       color:"#E53935",emoji:"🏆"},
   ],
   "リトミック": [
@@ -59,7 +59,7 @@ const S = {
 
 const CATS=[{name:"ダンス",count:36,icon:"💃"},{name:"サッカー",count:26,icon:"⚽"},{name:"英語・英会話",count:39,icon:"🌍"},{name:"ピアノ",count:41,icon:"🎹"},{name:"スイミング",count:15,icon:"🏊"},{name:"バレエ",count:17,icon:"🩰"},{name:"空手",count:12,icon:"🥋"},{name:"K-POP",count:10,icon:"💜"},{name:"リトミック",count:14,icon:"🎵"},{name:"幼児教室",count:16,icon:"🧒"},{name:"学習塾",count:53,icon:"📝"}];
 
-const INFO={"ダンス":{fee:"5,000〜10,000円",age:"3歳〜",skills:"リズム感・柔軟性・集中力・協調性",desc:"江戸川区ではリディアダンスアカデミーが2校を展開。初心者クラスが充実しています。"},"サッカー":{fee:"3,000〜8,000円",age:"3歳〜",skills:"体力・瞬発力・協調性・判断力",desc:"チームプレーで協調性が身につく人気スポーツ。"},"英語・英会話":{fee:"8,000〜15,000円",age:"1歳半〜",skills:"リスニング・発音・異文化理解",desc:"幼少期からの英語教育は発音やリスニング力の向上に効果的。"},"ピアノ":{fee:"6,000〜10,000円",age:"3歳〜",skills:"音感・集中力・忍耐力・表現力",desc:"ピアノは脳の発達に効果的。忍耐力も育ちます。"},"スイミング":{fee:"6,000〜9,000円",age:"6ヶ月〜",skills:"体力・持久力・心肺機能",desc:"習い事人気No.1。全身運動で体力向上。"},"バレエ":{fee:"6,000〜12,000円",age:"3歳〜",skills:"柔軟性・姿勢・表現力",desc:"美しい姿勢と柔軟性が身につきます。"},"空手":{fee:"5,000〜8,000円",age:"3歳〜",skills:"礼儀・集中力・忍耐力",desc:"礼儀作法を重視する空手は心身の鍛錬に最適。"},"K-POP":{fee:"7,000〜16,000円",age:"4歳〜",skills:"リズム感・表現力・協調性",desc:"大人気のK-POPダンスで楽しく学べます。"},"リトミック":{fee:"4,000〜6,000円",age:"0歳〜",skills:"リズム感・表現力・感性",desc:"0歳から始められる音楽教育。"},"幼児教室":{fee:"10,000〜16,000円",age:"0歳〜",skills:"記憶力・思考力・集中力",desc:"知育プログラムで考える力を伸ばします。"},"学習塾":{fee:"7,000〜33,000円",age:"3歳〜",skills:"基礎学力・思考力・受験対策",desc:"基礎学力から受験対策まで。"}};
+const INFO={"ダンス":{fee:"5,000〜10,000円",age:"3歳〜",skills:"リズム感・柔軟性・集中力・協調性",desc:"江戸川区ではリディアダンスアカデミーが3校を展開。初心者クラスが充実しています。"},"サッカー":{fee:"3,000〜8,000円",age:"3歳〜",skills:"体力・瞬発力・協調性・判断力",desc:"チームプレーで協調性が身につく人気スポーツ。"},"英語・英会話":{fee:"8,000〜15,000円",age:"1歳半〜",skills:"リスニング・発音・異文化理解",desc:"幼少期からの英語教育は発音やリスニング力の向上に効果的。"},"ピアノ":{fee:"6,000〜10,000円",age:"3歳〜",skills:"音感・集中力・忍耐力・表現力",desc:"ピアノは脳の発達に効果的。忍耐力も育ちます。"},"スイミング":{fee:"6,000〜9,000円",age:"6ヶ月〜",skills:"体力・持久力・心肺機能",desc:"習い事人気No.1。全身運動で体力向上。"},"バレエ":{fee:"6,000〜12,000円",age:"3歳〜",skills:"柔軟性・姿勢・表現力",desc:"美しい姿勢と柔軟性が身につきます。"},"空手":{fee:"5,000〜8,000円",age:"3歳〜",skills:"礼儀・集中力・忍耐力",desc:"礼儀作法を重視する空手は心身の鍛錬に最適。"},"K-POP":{fee:"7,000〜16,000円",age:"4歳〜",skills:"リズム感・表現力・協調性",desc:"大人気のK-POPダンスで楽しく学べます。"},"リトミック":{fee:"4,000〜6,000円",age:"0歳〜",skills:"リズム感・表現力・感性",desc:"0歳から始められる音楽教育。"},"幼児教室":{fee:"10,000〜16,000円",age:"0歳〜",skills:"記憶力・思考力・集中力",desc:"知育プログラムで考える力を伸ばします。"},"学習塾":{fee:"7,000〜33,000円",age:"3歳〜",skills:"基礎学力・思考力・受験対策",desc:"基礎学力から受験対策まで。"}};
 
 const AREAS=[{n:"小岩",c:15},{n:"新小岩",c:18},{n:"葛西",c:20},{n:"船堀",c:12}];
 
@@ -89,7 +89,7 @@ export default function App(){
     <div style={{maxWidth:1100,margin:"0 auto",padding:"18px 20px 0"}}><div style={{fontSize:14,color:"#666"}}><span style={{fontWeight:800,fontSize:20,color:"#0277BD"}}>{regular.length+(featured?1:0)}</span> 件のスクール</div></div>
     <main style={{maxWidth:1100,margin:"0 auto",padding:"14px 20px 40px",display:"flex",flexDirection:"column",gap:18}}>{featured&&<Featured s={featured} catName={cat}/>}{regular.map((s,i)=><Card key={s.id} s={s} idx={i} catName={cat}/>)}</main>
     <section style={{background:"#fff",borderTop:"1px solid #eee",padding:"36px 20px"}}><div style={{maxWidth:1100,margin:"0 auto"}}><h2 style={{fontSize:20,fontWeight:800,color:"#1a1a2e",marginBottom:14}}>{catData?.icon} {cat}スクールとは？</h2><p style={{fontSize:14,color:"#555",lineHeight:2}}>{info.desc}</p><div style={{marginTop:18,display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(180px,1fr))",gap:10}}><div style={{background:"#FFF3E0",borderRadius:14,padding:14,textAlign:"center"}}><div style={{fontSize:11,color:"#888"}}>💰 月謝相場</div><div style={{fontSize:16,fontWeight:800,color:"#E65100"}}>{info.fee}</div></div><div style={{background:"#E8F5E9",borderRadius:14,padding:14,textAlign:"center"}}><div style={{fontSize:11,color:"#888"}}>👶 対象年齢</div><div style={{fontSize:16,fontWeight:800,color:"#2E7D32"}}>{info.age}</div></div><div style={{background:"#E3F2FD",borderRadius:14,padding:14,textAlign:"center"}}><div style={{fontSize:11,color:"#888"}}>✨ スキル</div><div style={{fontSize:12,fontWeight:700,color:"#1565C0",lineHeight:1.6}}>{info.skills}</div></div></div></div></section>
-    <section style={{background:"#f5f6fa",padding:"36px 20px"}}><div style={{maxWidth:1100,margin:"0 auto"}}><h2 style={{fontSize:20,fontWeight:800,color:"#1a1a2e",marginBottom:18}}>❓ よくある質問</h2><FAQ q={`江戸川区で人気の${cat}スクールは？`} a={`${schools.slice(0,3).map(s=>s.name).join('、')}などが人気です。`}/><FAQ q={`${cat}スクールの月謝は？`} a={`月謝相場は${info.fee}です。`}/>{cat==="ダンス"&&<FAQ q="リディアダンスアカデミーの江戸川区の教室は？" a="京成小岩校、新小岩校の2校です。初回体験無料。"/>}</div></section>
+    <section style={{background:"#f5f6fa",padding:"36px 20px"}}><div style={{maxWidth:1100,margin:"0 auto"}}><h2 style={{fontSize:20,fontWeight:800,color:"#1a1a2e",marginBottom:18}}>❓ よくある質問</h2><FAQ q={`江戸川区で人気の${cat}スクールは？`} a={`${schools.slice(0,3).map(s=>s.name).join('、')}などが人気です。`}/><FAQ q={`${cat}スクールの月謝は？`} a={`月謝相場は${info.fee}です。`}/>{cat==="ダンス"&&<FAQ q="リディアダンスアカデミーの江戸川区の教室は？" a="小岩校、西葛西校、京成小岩校の3校です。初回体験無料。"/>}</div></section>
 
         <section style={{background:"#f8fafd",padding:"32px 20px",borderTop:"1px solid #f0f0f0"}}><div style={{maxWidth:1100,margin:"0 auto"}}>
       <h2 style={{fontSize:20,fontWeight:900,color:"#1a1a2e",marginBottom:14}}>📍 江戸川区の子供ダンス習い事事情</h2>
